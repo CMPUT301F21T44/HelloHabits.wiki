@@ -10,3 +10,19 @@
 | Chenxuan Li     | chenxuan | CxLeo         |
 | Juyoung Kim     | juyoung1 | juyoung-lab   |
 | Mark Jia        | mjia     | mosaicthej    |
+
+## Project Deliverables
+
+### Part 2 - Preparation - 15 October 2021
+
+[**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
+
+[**Object-Oriented Analysis**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/CRC.md)
+
+**User Interface Mockups and Storyboard Sequences:**
+
+To be made
+
+**Tool use:**
+
+- This wiki
