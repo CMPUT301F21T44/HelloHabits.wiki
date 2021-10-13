@@ -9,7 +9,7 @@ This contains all information about the CMPUT 301 Project by this team.
 | Charles Ancheta | cancheta | cbebe         |
 | Ashutosh Lamba  | alamba   | ashutoshlamba |
 | Kynan Sorochan  | krosocha | krosocha      |
-| Chenxuan Li     | chenxuan | CxLeo         |
+| Chenxuan Wang   | chenxuan | CxLeo         |
 | Juyoung Kim     | juyoung1 | juyoung-lab   |
 | Mark Jia        | mjia     | mosaicthej    |
 
