@@ -21,9 +21,10 @@ This contains all information about the CMPUT 301 Project by this team.
 
 [**Object-Oriented Analysis**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/CRC.md)
 
-**User Interface Mockups and Storyboard Sequences:**
+[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/master/doc/mockups)
 
-To be made
+[**Storyboard Sequences**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/storyboard_draft.md)
+
 
 **Tool use:**
 
