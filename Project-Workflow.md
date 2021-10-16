@@ -73,57 +73,13 @@ If you've read the [linked articles](#git-articles), you should know that the be
 
 2. Stage your changes by using the [`git add`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-add) command.
 
-   To stage individual files:
-
-   ```bash
-   git add CHANGED_FILE(S)...
-   ```
-
-   To unstage individual files:
-
-   ```bash
-   git reset CHANGED_FILE(S)...
-   ```
-
-   To stage all changes in the current directory:
-
-   ```bash
-   git add .
-   ```
-
-   To unstage all changes in the current directory:
-
-   ```bash
-   git reset .
-   ```
-
-   To unstage **all** changes:
-
-   ```bash
-   git reset
-   ```
-
    **Make sure that you're creating atomic commits and not grouping unrelated changes together in a single commit.**
 
 3. Commit your changes using the [`git commit`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-commit) command. Make sure to read the article on [how to write a Git commit messages](https://chris.beams.io/posts/git-commit/) if you still haven't.
 
-4. Repeat steps 1-3 until you are ready to push your changes upstream and make it visible online.
+4. Repeat steps 1-3 until you are ready to [`git push`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-push) your changes upstream and make it visible online.
 
-   To publish a new remote branch:
-
-   ```bash
-   git push --set-upstream origin BRANCH_NAME
-   ```
-
-   where `BRANCH_NAME` is the name of your branch.
-
-   To update an existing remote branch:
-
-   ```bash
-   git push
-   ```
-
-   This step is important if you're collaborating with another team member in the same branch.
+   Publish your changes regularly if you're collaborating with another team member in the same branch.
 
    If you want to check out to another team member's branch:
 
