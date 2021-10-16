@@ -10,7 +10,6 @@ This contains all information about the CMPUT 301 Project by this team.
 | Ashutosh Lamba  | alamba   | ashutoshlamba |
 | Kynan Sorochan  | krosocha | krosocha      |
 | Chenxuan Wang   | chenxuan | CxLeo         |
-| Juyoung Kim     | juyoung1 | juyoung-lab   |
 | Mark Jia        | mjia     | mosaicthej    |
 
 # Project Deliverables
@@ -25,7 +24,28 @@ This contains all information about the CMPUT 301 Project by this team.
 
 [**Storyboard Sequence**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/storyboard_draft.md)
 
-
 **Tool use:**
 
 - This wiki
+
+## Part 3 - Half-Way Checkpoint - 5 November 2021
+
+**Addressing Feedback**
+
+**Code Base of Prototype**
+
+**Code Documentation**
+
+**Test Cases**
+
+**Object-Oriented Design**
+
+**Product Backlog**
+
+**User Interface Mockups**
+
+**Storyboard Sequences**
+
+**Sprint Planning and Reviews**
+
+**Demonstration**
