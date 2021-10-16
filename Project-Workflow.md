@@ -1,12 +1,13 @@
 # Project Git and Github Workflow
 
-We will be using the Feature Branches Git workflow for this project. This means that we will create a branch from `master` and then work on a fix/feature inside the branch. After finishing the development of the fix/feature, we then create a pull request on Github to be reviewed by another team member before getting merged to the `master` branch.
+We will be using the Feature Branches Git workflow for this project. This means that we will create a branch from `master` and then work on a fix/feature inside the branch.  
+After finishing the development of the fix/feature, we then create a pull request on Github to be reviewed by another team member before getting merged to the `master` branch.
 
 ## <a name="git-articles"></a>Git Commit Articles
 
 Two good articles about Git commits to easily communicate changes to the rest of the team:
 
-[How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+[How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)  
 [Atomic Commits](https://www.freshconsulting.com/insights/blog/atomic-commits/)
 
 # Workflow Steps
@@ -30,13 +31,13 @@ If you've read the [linked articles](#git-articles), you should know that the be
 
 1. Make sure that your local `master` branch is updated and you are checked out to `master`.
 
-   Change branch to `master` using [`git checkout`](#git-checkout):
+   Change branch to `master` using [`git checkout`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-checkout):
 
    ```bash
    git checkout master
    ```
 
-   Update your local `master` branch using [`git pull`](#git-pull):
+   Update your local `master` branch using [`git pull`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-pull):
 
    ```bash
    git pull
@@ -46,7 +47,7 @@ If you've read the [linked articles](#git-articles), you should know that the be
 
 2. Create a new branch from `master`.
 
-   Using a single [`git checkout -b`](#git-checkout-b) command:
+   Using a single [`git checkout -b`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-checkout-b) command:
 
    ```bash
    git checkout -b BRANCH_NAME
@@ -70,7 +71,7 @@ If you've read the [linked articles](#git-articles), you should know that the be
    - On Windows: `gradlew lint`
    - On Linux or Mac: `./gradlew lint`
 
-2. Stage your changes by using the [`git add`](#git-add) command.
+2. Stage your changes by using the [`git add`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-add) command.
 
    To stage individual files:
 
@@ -104,7 +105,7 @@ If you've read the [linked articles](#git-articles), you should know that the be
 
    **Make sure that you're creating atomic commits and not grouping unrelated changes together in a single commit.**
 
-3. Commit your changes using the [`git commit`](#git-commit) command. Make sure to read the article on [how to write a Git commit messages](https://chris.beams.io/posts/git-commit/) if you still haven't.
+3. Commit your changes using the [`git commit`](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Git-Commands#git-commit) command. Make sure to read the article on [how to write a Git commit messages](https://chris.beams.io/posts/git-commit/) if you still haven't.
 
 4. Repeat steps 1-3 until you are ready to push your changes upstream and make it visible online.
 
@@ -175,39 +176,3 @@ If you're a reviewer, make sure that the pull request maintains high quality cod
 
 Feel free to make comments on parts of the code that you don't understand or seem questionable.
 After looking thoroughly at the code, you can either approve the existing changes or require new changes before merging the pull request.
-
-# Appendix: Git Commands
-
-<a name="git-checkout"></a>**`git checkout BRANCH`**
-
-- Changes your current branch to `BRANCH`.
-- <a name="git-checkout-b"></a>Providing a `-b BRANCH_NAME` flag creates a new branch and changes the current branch to the created branch. Equivalent to:
-
-  ```bash
-  git branch BRANCH_NAME
-  git checkout BRANCH_NAME
-  ```
-
-<a name="git-pull"></a>**`git pull [REMOTE BRANCH]`**
-
-- Equivalent to [`git fetch`](#git-fetch) followed by a [`git merge`](#git-merge)` REMOTE/CURRENT_BRANCH`. Merges the current upstream branch if no remote branch is specified.
-
-<a name="git-fetch"></a>**`git fetch`**
-
-- Updates your remote branches.
-
-<a name="git-merge"></a>**`git merge LOCAL_BRANCH|REMOTE/BRANCH`**
-
-- Merges changes from LOCAL_BRANCH or REMOTE/BRANCH to your current branch.
-
-<a name="git-branch"></a>**`git branch BRANCH_NAME`**
-
-- Creates a local branch from your current branch named `BRANCH_NAME`
-
-<a name="git-add"></a>**`git add [FILES...]`**
-
-- Adds file(s) to the staging area. This is different from `commit`, which is usually the step after you're done making changes to the staged files.
-
-<a name="git-commit"></a>**`git commit`**
-
-- Creates a record of your changes to the repository.
