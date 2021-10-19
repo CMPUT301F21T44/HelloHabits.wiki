@@ -46,6 +46,6 @@ This contains all information about the CMPUT 301 Project by this team.
 
 **Storyboard Sequences**
 
-**[Sprint Planning](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Sprints) and Reviews**
+**Sprint Planning and Reviews**
 
 **Demonstration**
