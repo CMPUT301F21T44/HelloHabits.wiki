@@ -1,4 +1,4 @@
-## <a name="October-12-2021"></a>**'October 12 2021'**
+## <a name="October-12-2021"></a>**`October 12 2021`**
 -Meet with TA
 
 -Finished Backlog with Story Points and Risk Level
