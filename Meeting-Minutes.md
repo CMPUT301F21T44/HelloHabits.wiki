@@ -1,13 +1,15 @@
 ## <a name="October-12-2021"></a>**`October 12 2021`**
--Meet with TA
+- Meet with TA
 
--Finished Backlog with Story Points and Risk Level
+- Finished Backlog with Story Points and Risk Level
 
--Kynan to finish story board
--Charles to finish UI Mock Up
--Chenxuan to finish Fixing Backlog titles
+- Kynan to finish story board
 
--Attendance: Mark, Charles, Kynan, Chenxuan, Ash had a twisted ankle and attended through zoom
+- Charles to finish UI Mock Up
+
+- Chenxuan to finish Fixing Backlog titles
+
+- Attendance: Mark, Charles, Kynan, Chenxuan, Ash had a twisted ankle and attended through zoom
 
 ## <a name="October-18-2021"></a>**`October 18 2021`**
 
