@@ -33,4 +33,4 @@
 
 - Discussed dependencies
 
-- Kynan, Mark, Charles, Chenxuan, and Ash attended
+- Kynan, Mark, Charles, Chenxuan, and Ash attended.  Meeting was on Discord.
