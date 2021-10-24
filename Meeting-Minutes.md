@@ -24,3 +24,13 @@
 - Went over some of the code
 
 - Charles, Kynan, Mark, and Chenxuan were able to attend, meeting was had over discord in the evening.  This was not during a lab
+
+## <a name="October-23-2021"></a>**`October 23 2021`**
+
+- Review of progress made during the week.  How people felt about their code.
+
+- Made assignments for Sprint 2 (milestone 2)
+
+- Discussed dependencies
+
+- Kynan, Mark, Charles, Chenxuan, and Ash attended
