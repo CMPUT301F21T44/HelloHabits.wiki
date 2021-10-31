@@ -34,3 +34,21 @@
 - Discussed dependencies
 
 - Kynan, Mark, Charles, Chenxuan, and Ash attended.  Meeting was on Discord.
+
+## <a name="October-30-2021"></a>**`October 30 2021`**
+
+- reviewed updated requirements for the project, determined what needs to be done, update UI Mock Ups, UML Diagrams, Documentation, Testing, and Demo
+
+- Discussed what the back arrow button should do to avoid confusion for the user, created a navigation issue
+
+- Kynan assigned fixing UI Mock Ups
+
+- Charles tp give examples of UML and test cases
+
+- Chenxuan and Ash will work on making test cases
+
+- Mark will work on UML Diagrams
+
+- Everyone works on Documentation
+
+- Met over discord, Kynan, Mark, Charles, Ash, and Chenxuan were able to attend
