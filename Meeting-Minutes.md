@@ -55,8 +55,12 @@
 
 ## <a name="November-2-2021"></a>**`November 2 2021`**
 
-- met with Sakib to check in
+- met with Sakib to check in on our progress over discord
 
 - got info on how to handle the feedback from project part 2
 
 - reviewed what we are missing from our project to be ready for project part 3
+
+- was informed about the demo on our app the week after reading week
+
+- Ash, Charles, Chenxuan, Kynan, and Mark were there
