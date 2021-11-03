@@ -52,3 +52,11 @@
 - Everyone works on Documentation
 
 - Met over discord, Kynan, Mark, Charles, Ash, and Chenxuan were able to attend
+
+## <a name="November-2-2021"></a>**`November 2 2021`**
+
+- met with Sakib to check in
+
+- got info on how to handle the feedback from project part 2
+
+- reviewed what we are missing from our project to be ready for project part 3
