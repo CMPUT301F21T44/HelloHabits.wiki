@@ -54,11 +54,11 @@ Our code uses JavaDoc documentation. Due to `javadoc` program errors, we were no
 
 **Test Cases**
 
-Unit tests for Model and ViewModel classes are provided. However, problems with Firebase prevented us from completing intent testing.
+Complete intent testing for Login, Habit, Habit Event. Unit testing for utility classes.
 
 **Object-Oriented Design**
 
-- UML Diagrams
+- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/uml)
 - [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/CRC.md)
 
 [**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
