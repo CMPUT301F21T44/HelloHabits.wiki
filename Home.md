@@ -32,20 +32,51 @@ This contains all information about the CMPUT 301 Project by this team.
 
 **Addressing Feedback**
 
+> OOP Analysis: Missing requirements. Who is responsible for listing users or how do users search for other users to follow?
+
+We modified the `Social` class and added the "list the users that one can follow" responsibility. This will be implemented by the Final checkpoint.
+
+> Habbits don't need to know which habbit events belong to them?
+
+We modified the `Habit` CRC card to include the responsibility of knowing which events belong to a `Habit`, listing `HabitEvent` as a collaborator.
+
+> Visual indicators mentioned in Social but Habbits don't seem to have any sort of strength/visual indicator.
+
+By knowing how many `HabitEvents` belong to a `Habit`, it can calculate the consistency of the habit and can then be displayed using a 3-tier visual indicator (red: < 50%, orange: >= 50% and < 75%, green: >= 75%).
+
 **Code Base of Prototype**
+
+See [`Part3`](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3) branch for the Part 3 code base.
 
 **Code Documentation**
 
+Our code uses JavaDoc documentation. Due to `javadoc` program errors, we were not able to compile generated JavaDoc.
+
 **Test Cases**
+
+Unit tests for Model and ViewModel classes are provided. However, problems with Firebase prevented us from completing intent testing.
 
 **Object-Oriented Design**
 
-**Product Backlog**
+- UML Diagrams
+- [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/CRC.md)
 
-**User Interface Mockups**
+[**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
 
-**Storyboard Sequences**
+[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/mockups)
+
+[**Storyboard Sequences**](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/storyboard_draft.md)
 
 **Sprint Planning and Reviews**
 
+- Our team's sprint planning is done using GitHub [Milestones](https://github.com/CMPUT301F21T44/HelloHabits/milestones?state=closed).
+
+- [Meeting minutes](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Meeting-Minutes)
+
 **Demonstration**
+
+- To be done after Reading Week (November 16?)
+
+**Tool Use**
+
+- Still this wiki
