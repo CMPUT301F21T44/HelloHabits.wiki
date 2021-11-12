@@ -64,3 +64,19 @@
 - was informed about the demo on our app the week after reading week
 
 - Ash, Charles, Chenxuan, Kynan, and Mark were there
+
+## <a name="November-11-2021"></a>**`November 11 2021`**
+
+- Discussed what we need for the rest of the project
+
+- Discussed what things need to trigger a notification
+
+- Added the new/updated issues from eclass and reopened any that were closed based off those updates
+
+- Discussed how to accomplish those new issues
+
+- Made assignments for issues on GitHub
+
+- Discussed how to test certain features, decided to wait to talk to Sakib on tests before assigning them
+
+- Ash, Charles, Chenxuan, Kynan, and Mark all attended over Discord
