@@ -80,3 +80,17 @@
 - Discussed how to test certain features, decided to wait to talk to Sakib on tests before assigning them
 
 - Ash, Charles, Chenxuan, Kynan, and Mark all attended over Discord
+
+## <a name="November-16-2021"></a>**`November 16 2021`**
+
+- Gave our first demo of the app to Sakib
+
+- Reviewed what we accomplished for part 3
+
+- Discussed what still needs to be done to be done by the deadline
+
+- Discussed how the final presentation is going to work
+
+- Discussed our experience in the class
+
+- Sakib met with all of us over zoom
