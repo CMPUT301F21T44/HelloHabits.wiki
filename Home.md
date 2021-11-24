@@ -18,11 +18,11 @@ This contains all information about the CMPUT 301 Project by this team.
 
 [**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
 
-[**Object-Oriented Analysis**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/CRC.md)
+[**Object-Oriented Analysis**](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart2/doc/CRC.md)
 
-[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/master/doc/mockups)
+[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart2/doc/mockups)
 
-[**Storyboard Sequence**](https://github.com/CMPUT301F21T44/HelloHabits/blob/master/doc/storyboard_draft.md)
+[**Storyboard Sequence**](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart2/doc/storyboard_draft.md)
 
 **Tool use:**
 
@@ -46,7 +46,7 @@ By knowing how many `HabitEvents` belong to a `Habit`, it can calculate the cons
 
 **Code Base of Prototype**
 
-See [`Part3`](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3) branch for the Part 3 code base.
+See [`Part3`](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart3) branch for the Part 3 code base.
 
 **Code Documentation**
 
@@ -58,14 +58,14 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 
 **Object-Oriented Design**
 
-- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/UML)
-- [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/CRC.md)
+- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart3/doc/UML)
+- [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart3/doc/CRC.md)
 
 [**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
 
-[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/mockups)
+[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart3/doc/mockups)
 
-[**Storyboard Sequences**](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/storyboard_draft.md)
+[**Storyboard Sequences**](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart3/doc/storyboard_draft.md)
 
 **Sprint Planning and Reviews**
 
