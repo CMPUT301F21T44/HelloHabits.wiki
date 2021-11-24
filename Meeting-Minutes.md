@@ -94,3 +94,19 @@
 - Discussed our experience in the class
 
 - Sakib met with all of us over zoom
+
+## <a name="November-23-2021"></a>**`November 23 2021`**
+
+- Met with Sakib over Discord
+
+- Discussed where we are at/what we are each working on
+
+- Discussed when we are doing the presentation and what is entailed
+
+- Might be taking a new member
+
+- After meeting with Sakib, we made plans on how to finish the final issues
+
+- Went over specifics for how to accomplish specific issues
+
+- Kynan, Mark, Charles, and Chenxuan were able to attend.  Ash made plans to meet with Sakib later in the week
