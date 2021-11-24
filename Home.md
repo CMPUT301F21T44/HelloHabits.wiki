@@ -69,7 +69,7 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 
 **Sprint Planning and Reviews**
 
-- Our team's sprint planning is done using GitHub [Milestones](https://github.com/CMPUT301F21T44/HelloHabits/milestones?state=closed).
+- Our team's sprint planning is done using GitHub [Milestones](https://github.com/CMPUT301F21T44/HelloHabits/milestones?direction=desc&sort=due_date&state=closed).
 
 - [Meeting minutes](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Meeting-Minutes)
 
