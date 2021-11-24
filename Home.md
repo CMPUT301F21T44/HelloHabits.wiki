@@ -58,7 +58,7 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 
 **Object-Oriented Design**
 
-- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/uml)
+- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/Part3/doc/UML)
 - [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/Part3/doc/CRC.md)
 
 [**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
