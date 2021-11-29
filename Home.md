@@ -111,7 +111,7 @@ We edited the wording to make it have more of a group perspective.
 
 **Code Base of Prototype**
 
-See ['Part 4'] branch for the Part 4 code base.
+See ['Part4'] branch for the Part 4 code base.
 
 **Code Documentation**
 
