@@ -37,37 +37,37 @@
 
 ## <a name="October-30-2021"></a>**`October 30 2021`**
 
-- reviewed updated requirements for the project, determined what needs to be done, update UI Mock Ups, UML Diagrams, Documentation, Testing, and Demo
+- Reviewed updated requirements for the project, determined what needs to be done, update UI Mock Ups, UML Diagrams, Documentation, Testing, and Demo
 
 - Discussed what the back arrow button should do to avoid confusion for the user, created a navigation issue
 
 - Kynan assigned fixing UI Mock Ups
 
-- Charles tp give examples of UML and test cases
+- Charles to give examples of UML and test cases
 
-- Chenxuan and Ash will work on making test cases
+- Chenxuan and Ash to work on making test cases
 
-- Mark will work on UML Diagrams
+- Mark to work on UML Diagrams
 
 - Everyone works on Documentation
 
-- Met over discord, Kynan, Mark, Charles, Ash, and Chenxuan were able to attend
+- Met over discord. Kynan, Mark, Charles, Ash, and Chenxuan were able to attend
 
 ## <a name="November-2-2021"></a>**`November 2 2021`**
 
-- met with Sakib to check in on our progress over discord
+- Met with Sakib to check in on the teams progress over discord
 
-- got info on how to handle the feedback from project part 2
+- Got info on how to handle the feedback from project part 2
 
-- reviewed what we are missing from our project to be ready for project part 3
+- Reviewed what we are missing from our project to be ready for project part 3
 
-- was informed about the demo on our app the week after reading week
+- Was informed about the demo on our app the week after reading week
 
 - Ash, Charles, Chenxuan, Kynan, and Mark were there
 
 ## <a name="November-11-2021"></a>**`November 11 2021`**
 
-- Discussed what we need for the rest of the project
+- Discussed what is needed for the rest of the project
 
 - Discussed what things need to trigger a notification
 
@@ -83,9 +83,9 @@
 
 ## <a name="November-16-2021"></a>**`November 16 2021`**
 
-- Gave our first demo of the app to Sakib
+- Gave the first demo of the app to Sakib
 
-- Reviewed what we accomplished for part 3
+- Reviewed what was accomplished for part 3
 
 - Discussed what still needs to be done to be done by the deadline
 
@@ -93,19 +93,19 @@
 
 - Discussed our experience in the class
 
-- Sakib met with all of us over zoom
+- Sakib met with the entire team over zoom
 
 ## <a name="November-23-2021"></a>**`November 23 2021`**
 
 - Met with Sakib over Discord
 
-- Discussed where we are at/what we are each working on
+- Discussed where each team member is at/what each one is working on
 
-- Discussed when we are doing the presentation and what is entailed
+- Discussed when the team is doing the presentation and what is entailed
 
 - Might be taking a new member
 
-- After meeting with Sakib, we made plans on how to finish the final issues
+- After meeting with Sakib, plans were made on how to finish the final issues
 
 - Went over specifics for how to accomplish specific issues
 
