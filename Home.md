@@ -85,27 +85,27 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 
 **Addressing Feedback**
 
-> Code Base: Didn't see login/Login doesn't work
+> Code Base: Didn't see login/Login doesn't work.
 
 We have fixed the 'Login' page so that it works to sign in and register, as well as save a users password on their device.
 
-> Habits didn't delete
+> Habits didn't delete.
 
 We fixed the problems with interacting with 'FireBase' so that you can add, edit, and delete a 'Habit' properly.
 
-> Code Documentation: More descriptive javadoc is expected
+> Code Documentation: More descriptive javadoc is expected.
 
-We improved the descriptiveness of our 'javadocs'
+We improved the descriptiveness of our 'javadocs'.
 
-> Test Case: Have a set of unit tests that test the logic behind the UI
+> Test Case: Have a set of unit tests that test the logic behind the UI.
 
-We have added tests to different 'UI' models to test their logic
+We have added tests to different 'UI' models to test their logic.
 
-> Object-Oriented Design: Create an additional global/single UML diagram with these details
+> Object-Oriented Design: Create an additional global/single UML diagram with these details.
 
 Added a global UML diagram.
 
-> Sprint Planning: Some meeting points sound like they are from a single person's perspective
+> Sprint Planning: Some meeting points sound like they are from a single person's perspective.
 
 We edited the wording to make it have more of a group perspective.
 
