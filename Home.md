@@ -80,3 +80,69 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 **Tool Use**
 
 - Still this wiki
+
+## Part 4 - Final Checkpoint - 29 November 2021
+
+**Addressing Feedback**
+
+> Code Base: Didn't see login/Login doesn't work
+
+We have fixed the 'Login' page so that it works to sign in and register, as well as save a users password on their device.
+
+> Habits didn't delete
+
+We fixed the problems with interacting with 'FireBase' so that you can add, edit, and delete a 'Habit' properly.
+
+> Code Documentation: More descriptive javadoc is expected
+
+We improved the descriptiveness of our 'javadocs'
+
+> Test Case: Have a set of unit tests that test the logic behind the UI
+
+We have added tests to different 'UI' models to test their logic
+
+> Object-Oriented Design: Create an additional global/single UML diagram with these details
+
+Added a global UML diagram.
+
+> Sprint Planning: Some meeting points sound like they are from a single person's perspective
+
+We edited the wording to make it have more of a group perspective.
+
+**Code Base of Prototype**
+
+See ['Part 4'] branch for the Part 4 code base.
+
+**Code Documentation**
+
+Our code uses JavaDoc documentation.  Due to 'javadoc' program errors, we were not able to compile generated JavaDoc.
+
+**Test Cases**
+
+Complete intent testing for Login, Habit, Habit Event.  Unit testing for utility and UI classes.
+
+**Object-Oriented Design**
+
+- [UML Diagrams]
+- [CRC cards]
+
+[**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
+
+[**User Interface Mockups**]
+
+[**Storyboard Sequences**]
+
+**Sprint Planning and Reviews**
+
+- Our team's sprint planning is done using GitHub [Milestones](https://github.com/CMPUT301F21T44/HelloHabits/milestones?direction=desc&sort=due_date&state=closed).
+
+- [Meeting minutes](https://github.com/CMPUT301F21T44/HelloHabits/wiki/Meeting-Minutes)
+
+**Demonstration**
+
+- To be done during our lab on November 30, 2021
+
+**Tool Use**
+
+- Still this wiki
+
