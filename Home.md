@@ -87,19 +87,19 @@ Complete intent testing for Login, Habit, Habit Event. Unit testing for utility 
 
 > Code Base: Didn't see login/Login doesn't work.
 
-We have fixed the 'Login' page so that it works to sign in and register, as well as save a users password on their device.
+We have fixed the login page so that it works to sign in and register, as well as save a users password on their device.
 
 > Habits didn't delete.
 
-We fixed the problems with interacting with 'FireBase' so that you can add, edit, and delete a 'Habit' properly.
+We fixed the problems with interacting with Firebase so that you can add, edit, and delete a Habit properly.
 
 > Code Documentation: More descriptive javadoc is expected.
 
-We improved the descriptiveness of our 'javadocs'.
+This was due to people writing Javadocs for other people's code. We addressed this by requiring everyone to create Javadoc for their own code. We have also improved the descriptiveness of our existing Javadoc.
 
 > Test Case: Have a set of unit tests that test the logic behind the UI.
 
-We have added tests to different 'UI' models to test their logic.
+We have added tests to different UI models to test their logic.
 
 > Object-Oriented Design: Create an additional global/single UML diagram with these details.
 
@@ -111,26 +111,26 @@ We edited the wording to make it have more of a group perspective.
 
 **Code Base of Prototype**
 
-See ['Part4'] branch for the Part 4 code base.
+See [`ProjectPart4`](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart4) branch for the Part 4 code base.
 
 **Code Documentation**
 
-Our code uses JavaDoc documentation.  Due to 'javadoc' program errors, we were not able to compile generated JavaDoc.
+Our code still uses JavaDoc documentation. More detailed Javadocs have been created to address feedback.
 
 **Test Cases**
 
-Complete intent testing for Login, Habit, Habit Event.  Unit testing for utility and UI classes.
+Complete intent testing for Habit reordering, Following, Viewing other person's habits, and Accepting/Rejecting Follows. Unit testing for ViewModel classes and Firestore models.
 
 **Object-Oriented Design**
 
-- [UML Diagrams]
-- [CRC cards]
+- [UML Diagrams](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart4/doc/UML)
+- [CRC cards](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart4/doc/CRC.md)
 
 [**Product Backlog**](https://github.com/CMPUT301F21T44/HelloHabits/projects/1)
 
-[**User Interface Mockups**]
+[**User Interface Mockups**](https://github.com/CMPUT301F21T44/HelloHabits/tree/ProjectPart4/doc/mockups)
 
-[**Storyboard Sequences**]
+[**Storyboard Sequences**](https://github.com/CMPUT301F21T44/HelloHabits/blob/ProjectPart4/doc/storyboard_draft.md)
 
 **Sprint Planning and Reviews**
 
@@ -141,8 +141,3 @@ Complete intent testing for Login, Habit, Habit Event.  Unit testing for utility
 **Demonstration**
 
 - To be done during our lab on November 30, 2021
-
-**Tool Use**
-
-- Still this wiki
-
